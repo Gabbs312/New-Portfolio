@@ -5,8 +5,11 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>My Portfolio</title>
+    <title>Gabby Patsanza | Computer Science Portfolio</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&amp;family=Rum+Raisin&amp;display=swap" rel="stylesheet">
    
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script>
@@ -29,14 +32,13 @@
 </head>
 
 <body>
- 
+  <main>
   <section class="page-section" id="home">
     
-     <b><nav><ul>
+     <nav><ul>
     <li> <a href="https://github.com/Gabbs312" id="github"><?xml version="1.0"?><svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 30 30" width="25" height="25" fill="#5D6E5E">    
       <path d="M15,3C8.373,3,3,8.373,3,15c0,5.623,3.872,10.328,9.092,11.63C12.036,26.468,12,26.28,12,26.047v-2.051 c-0.487,0-1.303,0-1.508,0c-0.821,0-1.551-0.353-1.905-1.009c-0.393-0.729-0.461-1.844-1.435-2.526 c-0.289-0.227-0.069-0.486,0.264-0.451c0.615,0.174,1.125,0.596,1.605,1.222c0.478,0.627,0.703,0.769,1.596,0.769 c0.433,0,1.081-0.025,1.691-0.121c0.328-0.833,0.895-1.6,1.588-1.962c-3.996-0.411-5.903-2.399-5.903-5.098 c0-1.162,0.495-2.286,1.336-3.233C9.053,10.647,8.706,8.73,9.435,8c1.798,0,2.885,1.166,3.146,1.481C13.477,9.174,14.461,9,15.495,9 c1.036,0,2.024,0.174,2.922,0.483C18.675,9.17,19.763,8,21.565,8c0.732,0.731,0.381,2.656,0.102,3.594 c0.836,0.945,1.328,2.066,1.328,3.226c0,2.697-1.904,4.684-5.894,5.097C18.199,20.49,19,22.1,19,23.313v2.734 c0,0.104-0.023,0.179-0.035,0.268C23.641,24.676,27,20.236,27,15C27,8.373,21.627,3,15,3z"/>
-    </svg></a>
-  </div></li>
+    </svg></a></li>
   <li><a href="https://www.linkedin.com/in/gabrielle-patsanza-7125b4286"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#5D6E5E" class="bi bi-linkedin" viewBox="0 0 16 16">
     <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
   </svg></a></li>
@@ -44,30 +46,35 @@
       <li class="hideOnMobile"><a href="#aboutme">About Me</a></li>
       <li class="hideOnMobile"><a href="#myskills">My Skills</a></li>
       <li class="hideOnMobile"><a href="#mywork">My Work</a></li>
-      <li class="hideOnMobile"><a href="#careers">Career's</a></li>
+      <li class="hideOnMobile"><a href="#careers">Careers</a></li>
       
-    </ul></nav></b>
+    </ul></nav>
 <div class="home">
   <div class="home-cont">
 
    <div class="column5">
      <div class="card1">
-        <div class="container">
-          <h1 style="margin-bottom: 2px;"> Hi, I'm <span class="typing">Gabby</span><span class="cursor">|</span> <br> I'm a Computer Science Student!</h1>
-                  <p style="margin-right: 15%;">I have a passion for learning code and my main interests are in Web development,
-                    App development , Games development , machine learning and AI.</p> 
-                    <p></p>Welcome to my portfolio!</p>
+        <div class="container hero-copy">
+          <span class="hero-eyebrow">👋 Welcome to my portfolio</span>
+          <h1>Hi, I'm <span class="typing">Gabby</span><span class="cursor">|</span><br>I'm a Computer Science Student!</h1>
+          <p class="hero-intro">I love learning through code and turning ideas into web, app, game and AI projects.</p>
 
-            <div class="intocont">
-                  <h4 style="margin-bottom: -1px;">Email:</h4>
-                  <span>G.s.patsanza06@gmail.com</span>
-            </div>
-                <br>
+          <ul class="interest-list" aria-label="My main interests">
+            <li>Web</li>
+            <li>Apps</li>
+            <li>Games</li>
+            <li>AI</li>
+          </ul>
 
+          <div class="hero-contact">
+            <span>Email me</span>
+            <a href="mailto:G.s.patsanza06@gmail.com">G.s.patsanza06@gmail.com</a>
+          </div>
 
-            <div class="buttons">
-                  <a href="Gabrielle Patsanza's CV.pdf" class="downloadbtn" download>Download My Cv!</a>
-             </div>
+          <div class="buttons">
+            <a href="assets/documents/gabrielle-patsanza-cv.pdf" class="downloadbtn" download>Download My CV</a>
+            <a href="#mywork" class="downloadbtn secondarybtn">View My Work</a>
+          </div>
         </div>
       </div>
     </div>
@@ -75,494 +82,433 @@
 
     <div class="column5">
       <div class="card-h">
-        <div class="robot">
-          <script src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs" type="module"></script>
-          <dotlottie-player src="https://lottie.host/8c0250b7-232b-4d3c-b50c-b345e9acd6a4/bwdbtNfqP5.lottie" 
-          background="transparent" speed="1" style="width: 470px; height: 470px" loop autoplay></dotlottie-player>
+        <div class="robot-stage">
+          <span class="orbit-label orbit-code">Code</span>
+          <span class="orbit-label orbit-create">Create</span>
+          <span class="orbit-label orbit-learn">Learn</span>
+          <div class="robot">
+            <script src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs" type="module"></script>
+            <dotlottie-player src="https://lottie.host/8c0250b7-232b-4d3c-b50c-b345e9acd6a4/bwdbtNfqP5.lottie"
+            background="transparent" speed="1" style="width: 470px; height: 470px" loop autoplay></dotlottie-player>
+          </div>
         </div>
       </div>
     </div>  
   </div>
 
   <div class="harrow">
-        <div class="harrowOut">
-        <div class="harrowIn">
-          <a href="#aboutme">
-            <b><svg class="harrow2"xmlns="http://www.w3.org/2000/svg" height="50px" viewBox="0 -960 960 960" width="35px" fill="#f5fbef">
-            <path d="M480-360 280-560h400L480-360Z"/></svg></b>
-          </a></li>
-        </div>
-      </div>
+    <nav class="section-nav home-section-nav" aria-label="Home section navigation">
+      <a href="#aboutme">About me ↓</a>
+    </nav>
   </div>
+</div>
 
   </section>
   
    <section id="aboutme" class="page-section">
-      <div class="aboutcont" style="text-align: center;"><br>
-        
-        <b><span style="color: #748B75;">A bit about myself</span></b>
-        <h2>About Me</h2>
+      <div class="chapter-shell">
+        <header class="chapter-heading">
+          <span class="chapter-number">01 / About</span>
+          <p class="chapter-kicker">The person behind the pixels</p>
+          <h2>Curious mind.<br><span>Creative builder.</span></h2>
+        </header>
 
-      </div>
-      <div class="about-text">
-        <div class="column6">
-          <div class="card3">
-            <div class="container-pic">
-              <script src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs" type="module"></script>
-              <dotlottie-player src="https://lottie.host/8c0250b7-232b-4d3c-b50c-b345e9acd6a4/bwdbtNfqP5.lottie" 
-              background="transparent" speed="1" style="width: 480px; height: 480px" loop autoplay></dotlottie-player>
-            </div>
-          </div>
-        </div> 
-    
-        <div class="column6">
-          <div class="card2">
-              <div class="container">
-                     <p>Lorem ipsum dolor sit amet, consectetur 
-                      adipiscing elit, sed do ei usmod
-                      tempor incididunt ut labore et dolore magna aliqua. 
-                      Ut enim ad min im veniam, quis nostrud exercitation ullamco 
-                      laboris nisi ut aliquip ex e a commodo consequat. Duis aute
-                      irure dolor in reprehenderit in voluptate vel  </p>
+        <div class="about-story">
+          <div class="about-portrait" aria-hidden="true">
+            <div class="portrait-window">
+              <div class="window-bar"><span></span><span></span><span></span></div>
+              <div class="portrait-code">
+                <span class="code-comment">// meet Gabby</span>
+                <span><b>const</b> student = {</span>
+                <span>&nbsp;&nbsp;curious: <em>true</em>,</span>
+                <span>&nbsp;&nbsp;creative: <em>true</em>,</span>
+                <span>&nbsp;&nbsp;givingUp: <em>false</em></span>
+                <span>};</span>
               </div>
+              <div class="portrait-sticker">GP</div>
             </div>
-        </div>
-      </div>
-      
-      
-      <br>
-        
-    
-      
-      </div>
-    <div class="experience">
-      <br>
-      <div class="experience-title">
-        <h1 id="companies" style="margin-left: 20px;"> My IT Experiences</h1>
-      </div>
-        
-      
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-content">
-          <h3>Stemettes :  Jul - Aug 2023</h3>
-          <p>A month long learning course that helped me develop skills in Python</p>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-content">
-          <h3>Stemettes :  Oct 2023 - Mar 2024</h3>
-         <p>A four month long 1:1 mentorship programme.
-            This programme has workshops, networking sessions and 1:1
-            mentoring to help get ahead in the STEM world.</p>
-       </div>
-     </div>
+            <span class="doodle doodle-star">✦</span>
 
-      <div class="timeline-item">
-        <div class="timeline-content">
-         <h3>Fx Digital : Jul 2024</h3>
-          <p>A week long experience in the IT industry. At FX I got to work in 
-            all the departments.This allowed me to understand the different IT 
-            roles in a company.</p>
+          </div>
+
+          <article class="about-copy">
+            <span class="tape-label">Hello, world!</span>
+            <h3>I'm Gabby, a Computer Science student who learns by making.</h3>
+            <p>I enjoy turning ideas into websites, apps, games and AI experiments. For me, the best part of technology is the moment a tricky problem starts to make sense—and becomes something people can actually use.</p>
+            <p>I'm growing my skills through university, independent projects and hands-on industry experience. I bring curiosity, patience and a willingness to keep testing until things work.</p>
+            <div class="about-values" aria-label="What I bring">
+              <span>💡 Idea-led</span>
+              <span>🧩 Problem solver</span>
+              <span>🌱 Always learning</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="experience">
+          <div class="experience-intro">
+            <span class="chapter-number">My journey so far</span>
+            <h2>Experience log</h2>
+            <p>Every stop added a new tool, perspective or question to explore.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-marker">01</div>
+              <div class="timeline-content">
+                <div class="timeline-meta"><span>Jul – Aug 2023</span><span>Python</span></div>
+                <h3>Stemettes Learning Programme</h3>
+                <p>A month-long course that helped me build a foundation in Python and gain confidence through practical learning.</p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-marker">02</div>
+              <div class="timeline-content">
+                <div class="timeline-meta"><span>Oct 2023 – Mar 2024</span><span>Mentoring</span></div>
+                <h3>Stemettes 1:1 Mentorship</h3>
+                <p>Four months of workshops, networking and one-to-one mentoring that helped me understand the wider world of STEM.</p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-marker">03</div>
+              <div class="timeline-content">
+                <div class="timeline-meta"><span>Jul 2024</span><span>Industry</span></div>
+                <h3>FX Digital Work Experience</h3>
+                <p>Worked across different departments during a week in industry, learning how varied technical roles collaborate.</p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-marker">04</div>
+              <div class="timeline-content">
+                <div class="timeline-meta"><span>Feb 2025</span><span>QA &amp; QE</span></div>
+                <h3>FX Digital Quality Experience</h3>
+                <p>Spent a focused week with the QA and QE team. During my time with QA i learnt how to do manual testing as well as bug reporting. With the QE team I started to develop my typescript skills and coded and IR blaster remote to send commands to setup boxes. </p>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-marker">05</div>
+              <div class="timeline-content">
+                <div class="timeline-meta"><span>Jun 2025 – present </span><span>QE Intern</span></div>
+                <h3>FX Digital</h3>
+                <p>Quality Engineering Intern at FX Digital, contributing to the development and maintenance of automated testing frameworks for OTT and Smart TV applications across multiple platforms. Responsible for creating, debugging, and improving end-to-end automation using Appium, WebdriverIO, Cucumber, and Bolt, investigating device- and platform-specific issues, maintaining CI/CD pipelines, and developing tooling to improve test reliability and developer workflows..</p>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-content">
-          <h3>Fx Digital : Feb 2025</h3>
-         <p>A week long experience in the IT industry. At FX I got to work closely
-           in their QA and QE team, further developing my understanding.</p>
-       </div>
-     </div>
-     
-     <div class="timeline-item">
-        <div class="timeline-content">
-          <h3>Fx Digital : Jun - Sep 2025</h3>
-         <p>TBC.</p>
-       </div>
-     </div>
-    </div>
-  </div>
 
   <div class="random-facts">
+    <div class="random-facts-heading">
+      <span>A little more about me</span>
+      <h2>Random Facts</h2>
+    </div>
+
     <div class="random-text">
-        <div class="column6">
-          <div class="card3">
-            <div class="container">
-                <h2>Random facts</h2>
-                     <p>I like baking (And eating lots) </p>
-                     <p>I like to watch anime - My top 3 watches are AOT , Your name and Blue box</p>
-                     <p>I've travelled to Italy, Egypt, Greece, Tenerife, Scotland, Turkey</p>
-                     <p>I enjoy a good challenge</p>
-              </div>
-            </div>
-            
-          </div>
-        </div> 
-    
-        <div class="column6">
-          <div class="card2">
-              
-          </div>
-        </div>
+      <article class="fact-card">
+        <span class="fact-icon" aria-hidden="true">🧁</span>
+        <h3>Sweet tooth</h3>
+        <p>I love baking—and eating what I make just as much.</p>
+      </article>
 
-         <div class="arrows">
-        <div class="column7">
-          <div class="card4">
-            <div class="container">
-              <div class="s-arrow">
-                <div class="s-arrowOut">
-                  <div class="s-arrowIn">
-                    <a href="#myskills">
-                    <b><svg class="s-arrow2"xmlns="http://www.w3.org/2000/svg" height="50px" viewBox="0 -960 960 960" width="35px" fill="#f5fbef">
-                    <path d="M480-360 280-560h400L480-360Z"/></svg></b>
-                    </a></li>
-                  </div>
-                </div>
-               </div>
-            </div>
-              
-          </div>
-        </div> 
-    
-        <div class="column7">
-          <div class="card5">
-              <div class="container">
-                  <div class="carrow">
-                    <div class="carrowOut">
-                      <div class="carrowIn">
-                        <li><a href="#home">
-                        <svg class="carrow2"xmlns="http://www.w3.org/2000/svg" height="50px" viewBox="0 -960 960 960" width="35px" fill="#f5fbef">
-                        <path d="m280-400 200-200 200 200H280Z"/></svg>
-                        </a></li>
-                      </div>
-                    </div>
-                  </div>
-              </div>
-            </div>
-        </div>
-      </div>
+      <article class="fact-card">
+        <span class="fact-icon" aria-hidden="true">🎬</span>
+        <h3>Anime fan</h3>
+        <p>My top three watches are AOT, Your Name and Blue Box.</p>
+      </article>
 
+      <article class="fact-card">
+        <span class="fact-icon" aria-hidden="true">✈️</span>
+        <h3>Always exploring</h3>
+        <p>I've travelled to Italy, Egypt, Greece, Tenerife, Scotland and Turkey.</p>
+      </article>
 
+      <article class="fact-card">
+        <span class="fact-icon" aria-hidden="true">🧩</span>
+        <h3>Challenge accepted</h3>
+        <p>I enjoy a good challenge and finding my way through tricky problems.</p>
+      </article>
+    </div>
+
+    <nav class="section-nav about-section-nav" aria-label="About section navigation">
+      <a href="#home">↑ Home</a>
+      <a href="#myskills">Skills ↓</a>
+    </nav>
   </div>
-
-      
-        
-
-    
-
-    
   
 
   
-      <br>
+    <br>
     </section>
     <br>
 
-
-
-
-
-
     <section id="myskills" class="page-section">
-      
-      <div class="skills" style="padding: 5px;">
-        <b><p style="text-align: center; color: #5D6E5E;">Some of my key skills</p></b>
-        <h2 style="text-align: center;">My Skills</h2>
+      <div class="chapter-shell">
+        <header class="chapter-heading chapter-heading-dark">
+          <span class="chapter-number">02 / Toolkit</span>
+          <p class="chapter-kicker">What I use to make ideas real</p>
+          <h2>Skills in<br><span>motion.</span></h2>
+        </header>
 
-        <div class="skills-background">
-
-        <div class="skillsmain">
-          <div class="leftskills">
-            <h3>Hard Skills</h3>
-            <div class="skillbar">
-              <div class="info">
-                <p>Python</p>
-                <p> 45%</p>
-              </div>
-              <div class="bar">
-                <span class="skill python"></span>
-              </div>
+        <div class="skills-board">
+          <article class="skill-feature">
+            <div class="skill-feature-top">
+              <span class="skill-icon">🐍</span>
+              <span class="skill-status">Growing</span>
             </div>
+            <h3>Python</h3>
+            <p>My strongest programming foundation, used for learning core concepts, problem-solving and experiments.</p>
+            <div class="level-track" aria-label="Python confidence: developing"><span style="--level: 47%"></span></div>
+          </article>
 
-            <div class="skillbar">
-              <div class="info">
-                <p>JavaScript</p>
-                <p> 2%</p>
-              </div>
-              <div class="bar">
-                <span class="skill javascript"></span>
-              </div>
+          <article class="skill-feature">
+            <div class="skill-feature-top">
+              <span class="skill-icon">&lt;/&gt;</span>
+              <span class="skill-status">Building</span>
             </div>
+            <h3>HTML &amp; CSS</h3>
+            <p>I build responsive pages with clear structure, strong visual hierarchy and a playful sense of style.</p>
+            <div class="level-track" aria-label="HTML and CSS confidence: developing"><span style="--level: 32%"></span></div>
+          </article>
 
-            <div class="skillbar">
-              <div class="info">
-                <p>Html</p>
-                <p> 27%</p>
-              </div>
-              <div class="bar">
-                <span class="skill html"></span>
-              </div>
+          <article class="skill-feature">
+            <div class="skill-feature-top">
+              <span class="skill-icon">JS</span>
+              <span class="skill-status">Learning</span>
             </div>
-
-            <div class="skillbar">
-              <div class="info">
-                <p>Css</p>
-                <p> 27%</p>
-              </div>
-              <div class="bar">
-                <span class="skill css"></span>
-              </div>
-            </div>
-
-      
-          </div>
-
-          
-
+            <h3>JavaScript</h3>
+            <p>I'm learning to add interaction, animation and useful behaviour to the experiences I create.</p>
+            <div class="level-track" aria-label="JavaScript confidence: learning"><span style="--level: 28%"></span></div>
+          </article>
         </div>
-      </div>
-      <br>
-      <div class="arrows">
-        <div class="column7">
-          <div class="card4">
-            <div class="container">
-              <div class="s-arrow">
-                <div class="s-arrowOut">
-                  <div class="s-arrowIn">
-                    <a href="#mywork">
-                    <b><svg class="s-arrow2"xmlns="http://www.w3.org/2000/svg" height="50px" viewBox="0 -960 960 960" width="35px" fill="#f5fbef">
-                    <path d="M480-360 280-560h400L480-360Z"/></svg></b>
-                    </a></li>
-                  </div>
-                </div>
-               </div>
-            </div>
-              
-          </div>
-        </div> 
-    
-        <div class="column7">
-          <div class="card5">
-              <div class="container">
-                  <div class="carrow">
-                    <div class="carrowOut">
-                      <div class="carrowIn">
-                        <li><a href="#aboutme">
-                        <svg class="carrow2"xmlns="http://www.w3.org/2000/svg" height="50px" viewBox="0 -960 960 960" width="35px" fill="#f5fbef">
-                        <path d="m280-400 200-200 200 200H280Z"/></svg>
-                        </a></li>
-                      </div>
-                    </div>
-                  </div>
-              </div>
-            </div>
-        </div>
-      </div>
-      <br>
-      
 
+        <div class="skills-secondary" aria-label="Additional programming skills">
+          <article class="compact-skill">
+            <span class="compact-skill-code">C</span>
+            <div>
+              <h3>C</h3>
+              <span>Beginner</span>
+            </div>
+          </article>
+
+          <article class="compact-skill">
+            <span class="compact-skill-code">ARM</span>
+            <div>
+              <h3>ARM Assembly</h3>
+              <span>Beginner</span>
+            </div>
+          </article>
+
+          <article class="compact-skill">
+            <span class="compact-skill-code">TS</span>
+            <div>
+              <h3>TypeScript</h3>
+              <span>Novice</span>
+            </div>
+          </article>
+
+          <article class="compact-skill">
+            <span class="compact-skill-code">λ</span>
+            <div>
+              <h3>Haskell</h3>
+              <span>Beginner</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="skills-mix">
+          <div>
+            <span class="tape-label">Beyond the code</span>
+            <h3>How I work</h3>
+          </div>
+          <ul>
+            <li><span>01</span>Curious questioning</li>
+            <li><span>02</span>Careful testing</li>
+            <li><span>03</span>Creative thinking</li>
+            <li><span>04</span>Clear communication</li>
+            <li><span>05</span>Resilient problem-solving</li>
+          </ul>
+        </div>
+
+        <nav class="section-nav" aria-label="Skills section navigation">
+          <a href="#aboutme">↑ About</a>
+          <a href="#mywork">Work ↓</a>
+        </nav>
       </div>
     </section>
 
 
     <section id="mywork" class="page-section">
-      <div class="workcont" style="text-align: center; padding: 5px;"><br>
-        
-        <b><span style="color: #748B75;">Some of my projects</span></b>
-        <h2>My work</h2>
+      <div class="chapter-shell">
+        <header class="chapter-heading">
+          <span class="chapter-number">03 / Selected work</span>
+          <p class="chapter-kicker">Learning out loud, one build at a time</p>
+          <h2>Things I've<br><span>made.</span></h2>
+        </header>
 
-        <div class="hoverbox">
-        <br>
-     
-
-      <div class="grid-text">
-        <div class="comp-column">
-          <div class="comp-card">
-            <img class="stemetts" src="1175_stemettes.png">
-              <div class="comp-text-container">
-                <h2 style="margin-top: 3px;margin-bottom:-4px; margin-left:5px;">Stemettes</h2>
-                     <p>Lorem ipsum dolor sit amet, consectetur
-                      adipiscing elit, sed do ei usmod
-                      tempor incididunt ut labore et dolore magna aliqua.
-                      Ut enim ad min im veniam, quis nostrud exercitation ullamco
-                      laboris nisi ut aliquip ex e a commodo consequat. Duis aute
-                      irure dolor in reprehenderit in voluptate vel  
-                    </p>
-
-                    <div class="overlay">
-                      <div class="text2">
-                        orem ipsum dolor sit amet, consectetur
-                        adipiscing elit, sed do ei usmod
-                        tempor incididunt ut labore et dolore magna aliqua.
-                        Ut enim ad min i
-                      </div>
-                    </div>
-              </div>
-            </div>
-        </div>
-   
-        <div class="comp-column">
-          <div class="comp-card">
-            <img class="stemetts" src="1175_stemettes.png">
-              <div class="comp-text-container">
-                    <h2 style="margin-top: 3px;margin-bottom:-4px; margin-left:5px;">Stemettes</h2>
-                     <p>A 4-month long 1:1 mentorship programme.This programme has workshops,
-                       networking sessions and 1:1 mentoring to help get ahead in the STEM world
-                    </p>
-
-                    <div class="overlay">
-                      <div class="text2">
-                        orem ipsum dolor sit amet, consectetur
-                        adipiscing elit, sed do ei usmod
-                        tempor incididunt ut labore et dolore magna aliqua.
-                        Ut enim ad min i
-                      </div>
-                    </div>
-              </div>
-            </div>
-        </div>
-
-        <div class="comp-column">
-          <div class="comp-card">
-              <div class="comp-text-container">
-                     <p>Lorem ipsum dolor sit amet, consectetur
-                      adipiscing elit, sed do ei usmod
-                      tempor incididunt ut labore et dolore magna aliqua.
-                      Ut enim ad min im veniam, quis nostrud exercitation ullamco
-                      laboris nisi ut aliquip ex e a commodo consequat. Duis aute
-                      irure dolor in reprehenderit in voluptate vel  
-                    </p>
-
-                    <div class="overlay">
-                      <div class="text2">
-                        orem ipsum dolor sit amet, consectetur
-                        adipiscing elit, sed do ei usmod
-                        tempor incididunt ut labore et dolore magna aliqua.
-                        Ut enim ad min i
-                      </div>
-                    </div>
-              </div>
-            </div>
-        </div>
-
-        <div class="comp-column">
-          <div class="comp-card">
-              <div class="comp-text-container">
-                     <p>Lorem ipsum dolor sit amet, consectetur
-                      adipiscing elit, sed do ei usmod
-                      tempor incididunt ut labore et dolore magna aliqua.
-                      Ut enim ad min im veniam, quis nostrud exercitation ullamco
-                      laboris nisi ut aliquip ex e a commodo consequat. Duis aute
-                      irure dolor in reprehenderit in voluptate vel  
-                    </p>
-
-                    <div class="overlay">
-                      <div class="text2">
-                        orem ipsum dolor sit amet, consectetur
-                        adipiscing elit, sed do ei usmod
-                        tempor incididunt ut labore et dolore magna aliqua.
-                        Ut enim ad min i
-                      </div>
-                    </div>
-              </div>
-            </div>
-        </div>
-       
-      </div>
-
-
-      </div>
-
-       <div class="arrows">
-        <div class="column7">
-          <div class="card4">
-            <div class="container">
-              <div class="s-arrow">
-                <div class="s-arrowOut">
-                  <div class="s-arrowIn">
-                    <a href="#careers">
-                    <b><svg class="s-arrow2"xmlns="http://www.w3.org/2000/svg" height="50px" viewBox="0 -960 960 960" width="35px" fill="#f5fbef">
-                    <path d="M480-360 280-560h400L480-360Z"/></svg></b>
-                    </a></li>
-                  </div>
+        <div class="project-stack">
+          <article class="project-card project-featured">
+            <div class="project-visual portfolio-preview" aria-hidden="true">
+              <div class="mini-browser">
+                <div class="window-bar"><span></span><span></span><span></span></div>
+                <div class="mini-layout">
+                  <div><i></i><i></i><i></i></div>
+                  <b>GP</b>
                 </div>
-               </div>
-            </div>
-              
-          </div>
-        </div> 
-    
-        <div class="column7">
-          <div class="card5">
-              <div class="container">
-                  <div class="carrow">
-                    <div class="carrowOut">
-                      <div class="carrowIn">
-                        <li><a href="#myskills">
-                        <svg class="carrow2"xmlns="http://www.w3.org/2000/svg" height="50px" viewBox="0 -960 960 960" width="35px" fill="#f5fbef">
-                        <path d="m280-400 200-200 200 200H280Z"/></svg>
-                        </a></li>
-                      </div>
-                    </div>
-                  </div>
               </div>
+              <span class="project-stamp">You're here!</span>
             </div>
+            <div class="project-copy">
+              <span class="project-index">01 — FEATURED</span>
+              <h3>Personal Portfolio</h3>
+              <p>A responsive, personality-filled home for my work and story. Built to practise front-end development while making something that feels unmistakably mine.</p>
+              <ul class="project-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <a href="#home" class="project-link">Explore this site <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-note">
+            <div class="project-visual calculator-preview" aria-hidden="true">
+              <div class="calculator-device">
+                <div class="calculator-label">
+                  <span>PY</span>
+                  <small>calculator.py</small>
+                </div>
+                <div class="calculator-screen">
+                  <small>6 × 7</small>
+                  <strong>42</strong>
+                </div>
+                <div class="calculator-keys">
+                  <span>7</span><span>8</span><span>9</span><span class="operator">÷</span>
+                  <span>4</span><span>5</span><span>6</span><span class="operator">×</span>
+                  <span>1</span><span>2</span><span>3</span><span class="operator">−</span>
+                  <span>0</span><span>C</span><span class="equals">=</span><span class="operator">+</span>
+                </div>
+              </div>
+              <span class="calculator-sticker">Built with Python</span>
+            </div>
+            <div class="project-copy">
+              <span class="project-index">02 — Python foundations</span>
+              <h3>Python Calculator</h3>
+              <p>A calculator project created to practise Python fundamentals, user input, operators and clear program logic.</p>
+              <ul class="project-tags"><li>Python</li></ul>
+              <a href="https://github.com/Gabbs312/Python-Calculator" class="project-link">Check it out! <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-note project-next">
+            <div class="project-visual expense-preview" aria-hidden="true">
+              <div class="expense-dashboard">
+                <div class="expense-top">
+                  <div>
+                    <span>July spending</span>
+                    <strong>£580</strong>
+                    <small>of £1,000 budget</small>
+                  </div>
+                  <div class="expense-ring"><span>58%</span></div>
+                </div>
+                <div class="budget-track"><span></span></div>
+                <div class="expense-list">
+                  <div><span>🍔 <b>Food</b></span><strong>£140</strong></div>
+                  <div><span>🚆 <b>Travel</b></span><strong>£85</strong></div>
+                  <div><span>🛍️ <b>Shopping</b></span><strong>£60</strong></div>
+                </div>
+              </div>
+              <span class="budget-sticker">£420 left!</span>
+            </div>
+            <div class="project-copy">
+              <span class="project-index">03 — Diving into JavaScript</span>
+              <h3>Expense Tracker</h3>
+              <p>My first JavaScript and TypeScript mini project, created to make everyday spending easier to understand.</p>
+              <ul class="project-tags"><li>JavaScript</li><li>TypeScript</li></ul>
+              <a href="https://github.com/Gabbs312/Expense-Tracker" class="project-link">Check it out! <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-note">
+            <div class="project-visual python-preview" aria-hidden="true">
+              <span>&gt; python ideas.py</span>
+              <strong>Think → Build → Test<span class="terminal-cursor">_</span></strong>
+            </div>
+            <div class="project-copy">
+              <span class="project-index">04 — LEARNING LAB</span>
+              <h3>Python Experiments</h3>
+              <p>A growing collection of small challenges and experiments that help me practise logic, break down problems and become a more confident programmer.</p>
+              <ul class="project-tags"><li>Python</li><li>Problem-solving</li></ul>
+              <span class="project-soon">More details coming soon</span>
+            </div>
+          </article>
+
+          <article class="project-card project-note project-next">
+            <div class="project-visual next-preview" aria-hidden="true">
+              <span>?</span>
+              <div>next_project.loading()</div>
+            </div>
+            <div class="project-copy">
+              <span class="project-index">05 — NEXT UP</span>
+              <h3>The next build</h3>
+              <p>I'm still exploring what this one will become—possibly a useful app, a playful game or an AI-powered idea worth testing.</p>
+              <ul class="project-tags"><li>Ideas welcome</li><li>In progress</li></ul>
+              <a href="mailto:G.s.patsanza06@gmail.com?subject=Project%20idea" class="project-link">Share an idea <span>↗</span></a>
+            </div>
+          </article>
+
         </div>
+
+        <nav class="section-nav" aria-label="Work section navigation">
+          <a href="#myskills">↑ Skills</a>
+          <a href="#careers">Careers ↓</a>
+        </nav>
       </div>
-      
-
-
     </section>
 
     <section id="careers" class="page-section">
-      <div class="careers-text" style="padding: 5px;">
-        <b><p style="text-align: center; color: #5D6E5E;">Some of my careers</p></b>
-        <h2 style="text-align: center;">My Careers</h2><br>
+      <div class="chapter-shell">
+        <header class="chapter-heading chapter-heading-dark">
+          <span class="chapter-number">04 / Future paths</span>
+          <p class="chapter-kicker">Where curiosity could take me next</p>
+          <h2>Careers I'm<br><span>exploring.</span></h2>
+        </header>
 
-       
-        <div class="robot-container">
-          <div class="robot1">
-          <script src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.mjs"type="module">
-          </script>
-        
-          <dotlottie-player
-          src="https://lottie.host/4b24a0df-e95f-4e1b-a659-0259fd9e1aa8/tzbenDGGdk.lottie"
-          background="transparent"
-          speed="1"
-          style="width: 400px; height: 400px"
-          loop
-          autoplay>
-          </dotlottie-player>
-          
+        <div class="career-map">
+          <article class="career-route">
+            <div class="route-icon">⌘</div>
+            <h3>Software Development</h3>
+            <p>Building useful products by turning real problems into thoughtful, reliable code.</p>
+            <div class="route-reason"><b>Why it fits:</b> creativity + logic</div>
+          </article>
 
-          <div class="carrow">
-           <div class="carrowOut">
-             <div class="carrowIn">
-              <li><a href="#mywork">
-                <svg class="carrow2"xmlns="http://www.w3.org/2000/svg" height="50px" viewBox="0 -960 960 960" width="35px" fill="#f5fbef">
-            <path d="m280-400 200-200 200 200H280Z"/></svg>
-            </a></li>
-              </div>
-            </div>
-          </div>
+          <article class="career-route">
+            <div class="route-icon">✓</div>
+            <h3>Quality Engineering</h3>
+            <p>Asking the right questions, finding edge cases and helping teams create experiences people can trust.</p>
+            <div class="route-reason"><b>Why it fits:</b> detail + problem-solving</div>
+          </article>
 
-         
+          <article class="career-route">
+            <div class="route-icon">✦</div>
+            <h3>Quantitive Trading &amp; Research</h3>
+            <p>Combining my love of computing and math.</p>
+            <div class="route-reason"><b>Why it fits:</b> curiosity + impact</div>
+          </article>
         </div>
 
-        
+        <div class="career-cta">
+          <div>
+            <span class="tape-label">Plot twist: I'm still exploring</span>
+            <h3>The best route might be one I haven't discovered yet.</h3>
+            <p>I'm open to opportunities that let me learn, contribute and build alongside thoughtful people.</p>
+          </div>
+          <a href="mailto:G.s.patsanza06@gmail.com" class="career-button">Let's talk <span>↗</span></a>
+        </div>
 
-        
-
+        <nav class="section-nav" aria-label="Careers section navigation">
+          <a href="#mywork">↑ Work</a>
+          <a href="#home">Back to top ↑</a>
+        </nav>
       </div>
-
-      
-      
-      
-      
-      
-
-      
-
     </section>
 
 
